@@ -15,9 +15,6 @@
         "${workspaceFolder}/.pixi/envs/default/lib/python3.14/site-packages"
     ],
 
-    // --- Pixi Code Extension ---
-    "pixi-code.pixiExecutable": "~/.pixi/bin/pixi",
-
     // --- C++ & Clangd ---
     "C_Cpp.intelliSenseEngine": "disabled",
     "clangd.arguments": [
